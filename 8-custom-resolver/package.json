@@ -28,6 +28,6 @@
     "@subsquid/substrate-typegen": "8.1.0",
     "@subsquid/typeorm-codegen": "2.4.0",
     "@types/node": "26.6.6",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
